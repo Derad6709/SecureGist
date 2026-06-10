@@ -7,7 +7,7 @@ The backend and frontend were all vibecoded.
 ## Features
 
 - 🔒 **AES-256-GCM encryption** in browser
-- 🔥 **Burn after reading** with configurable read limits
+- 🔥 **Burn after reading** with configurable read limit
 - ⏰ **Auto-expiration** (1-90 days)
 - 📦 **Multi-file support**
 - 🎨 **Syntax highlighting** for 100+ languages
